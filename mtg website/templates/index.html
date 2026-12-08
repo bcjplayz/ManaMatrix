@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MTG Card Search</title>
+</head>
+<body>
+    <form method="POST">
+        <input type="text" name="card_name" placeholder="Search for an MTG card..." required>
+        <button type="submit">Search</button>
+    </form>
+
+    {% if card %}
+        <h2>{{ card["name"] }}</h2>
+        <p><strong>Mana Cost:</strong> {{ card.get("mana_cost", "N/A") }}</p>
+        <p><strong>Colours:</strong> {{ card.get("colors", []) | join(", ") }}</p>
+        <p><strong>Type:</strong> {{ card["type_line"] }}</p>
+        <p><strong>Rarity:</strong> {{ card["rarity"] }}</p>
+        <p><strong>Set:</strong> {{ card["set_name"] }}</p>
+        <p><strong>Oracle Text:</strong> {{ card.get("oracle_text", "N/A") }}</p>
+    {% elif searched %}
+        <p>Card not found.</p>
+    {% endif %}
+</body>
+</html>
