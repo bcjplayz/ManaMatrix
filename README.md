@@ -25,6 +25,17 @@ Planned technologies:
 - Scryfall API – Magic card database and card information.
 - SQL – Database management.
 
+## Running the web app
+
+From the repository root, install the dependencies and start the app:
+
+```bash
+python -m pip install -r requirements.txt
+python -m mtg_website
+```
+
+Then open http://127.0.0.1:5000 in your browser.
+
 ## Project Status
 
 <badge color="warning">Early Development</badge>

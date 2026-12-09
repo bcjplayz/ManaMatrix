@@ -1,4 +1,4 @@
-from scryfall import get_card
+from .scryfall import get_card
 from flask import Flask, render_template, request
 
 app = Flask(__name__)
